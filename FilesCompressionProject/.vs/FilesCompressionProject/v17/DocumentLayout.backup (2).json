@@ -1,0 +1,267 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|c:\\users\\user 2004\\source\\repos\\filescompressionproject\\filescompressionproject\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form4.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form4.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\filescompressionproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4237B00E-FAB2-477E-AE17-CEBB2CEE528B}|FilesCompressionProject\\FilesCompressionProject.csproj|solutionrelative:filescompressionproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Program.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Program.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Program.cs",
+              "RelativeToolTip": "FilesCompressionProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:46:11.281Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form1.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form1.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form1.cs [Design]",
+              "RelativeToolTip": "FilesCompressionProject\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:37:54.675Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form1.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form1.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form1.cs",
+              "RelativeToolTip": "FilesCompressionProject\\Form1.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:40:55.961Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form2.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form2.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form2.cs [Design]",
+              "RelativeToolTip": "FilesCompressionProject\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:52:08.433Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form2.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form2.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form2.cs",
+              "RelativeToolTip": "FilesCompressionProject\\Form2.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:39:30.626Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form3.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form3.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form3.cs [Design]",
+              "RelativeToolTip": "FilesCompressionProject\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:00:43.785Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form3.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form3.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form3.cs",
+              "RelativeToolTip": "FilesCompressionProject\\Form3.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAiwOUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:44:24.114Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form4.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form4.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form4.cs [Design]",
+              "RelativeToolTip": "FilesCompressionProject\\Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:07:44.296Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form4.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form4.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form4.cs",
+              "RelativeToolTip": "FilesCompressionProject\\Form4.cs",
+              "ViewState": "AgIAAGICAAAAAAAAAAD4v2gCAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:45:10.333Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form5.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form5.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form5.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form5.cs [Design]",
+              "RelativeToolTip": "FilesCompressionProject\\Form5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:15:55.866Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form5.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form5.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form5.cs",
+              "RelativeToolTip": "FilesCompressionProject\\Form5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMsBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:45:44.167Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form6.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form6.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form6.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form6.cs [Design]",
+              "RelativeToolTip": "FilesCompressionProject\\Form6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:24:38.051Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form6.cs",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form6.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form6.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form6.cs",
+              "RelativeToolTip": "FilesCompressionProject\\Form6.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwBoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:52:28.802Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form4.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form4.Designer.cs",
+              "RelativeDocumentMoniker": "FilesCompressionProject\\Form4.Designer.cs",
+              "ToolTip": "C:\\Users\\User 2004\\source\\repos\\FilesCompressionProject\\FilesCompressionProject\\Form4.Designer.cs",
+              "RelativeToolTip": "FilesCompressionProject\\Form4.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAtwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:13:43.114Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

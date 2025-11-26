@@ -1,0 +1,165 @@
+﻿namespace FilesCompressionProject
+{
+    partial class Form4
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.btnBack = new System.Windows.Forms.Button();
+            this.btnPause = new System.Windows.Forms.Button();
+            this.btnCancel = new System.Windows.Forms.Button();
+            this.btnDeCompressFiles = new System.Windows.Forms.Button();
+            this.btnCompressFiles = new System.Windows.Forms.Button();
+            this.btnExtractSingleFile = new System.Windows.Forms.Button();
+            this.progressBarFiles = new System.Windows.Forms.ProgressBar();
+            this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
+            this.btnExit = new System.Windows.Forms.Button();
+            this.SuspendLayout();
+            // 
+            // btnBack
+            // 
+            this.btnBack.BackColor = System.Drawing.Color.MediumSpringGreen;
+            this.btnBack.Location = new System.Drawing.Point(633, 406);
+            this.btnBack.Name = "btnBack";
+            this.btnBack.Size = new System.Drawing.Size(198, 70);
+            this.btnBack.TabIndex = 9;
+            this.btnBack.Text = "Back";
+            this.btnBack.UseVisualStyleBackColor = false;
+            this.btnBack.Click += new System.EventHandler(this.btnBack_Click);
+            // 
+            // btnPause
+            // 
+            this.btnPause.BackColor = System.Drawing.Color.Turquoise;
+            this.btnPause.Location = new System.Drawing.Point(74, 406);
+            this.btnPause.Name = "btnPause";
+            this.btnPause.Size = new System.Drawing.Size(198, 70);
+            this.btnPause.TabIndex = 8;
+            this.btnPause.Text = "Pause";
+            this.btnPause.UseVisualStyleBackColor = false;
+            this.btnPause.Click += new System.EventHandler(this.btnPause_Click);
+            // 
+            // btnCancel
+            // 
+            this.btnCancel.BackColor = System.Drawing.Color.Turquoise;
+            this.btnCancel.Location = new System.Drawing.Point(74, 317);
+            this.btnCancel.Name = "btnCancel";
+            this.btnCancel.Size = new System.Drawing.Size(198, 70);
+            this.btnCancel.TabIndex = 7;
+            this.btnCancel.Text = "Cancel Operation";
+            this.btnCancel.UseVisualStyleBackColor = false;
+            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            // 
+            // btnDeCompressFiles
+            // 
+            this.btnDeCompressFiles.BackColor = System.Drawing.Color.Turquoise;
+            this.btnDeCompressFiles.Location = new System.Drawing.Point(74, 138);
+            this.btnDeCompressFiles.Name = "btnDeCompressFiles";
+            this.btnDeCompressFiles.Size = new System.Drawing.Size(198, 70);
+            this.btnDeCompressFiles.TabIndex = 6;
+            this.btnDeCompressFiles.Text = "Choose FilesCompress To DeCompress";
+            this.btnDeCompressFiles.UseVisualStyleBackColor = false;
+            this.btnDeCompressFiles.Click += new System.EventHandler(this.btnDeCompressFiles_Click);
+            // 
+            // btnCompressFiles
+            // 
+            this.btnCompressFiles.BackColor = System.Drawing.Color.Turquoise;
+            this.btnCompressFiles.Location = new System.Drawing.Point(74, 48);
+            this.btnCompressFiles.Name = "btnCompressFiles";
+            this.btnCompressFiles.Size = new System.Drawing.Size(198, 70);
+            this.btnCompressFiles.TabIndex = 5;
+            this.btnCompressFiles.Text = "Choose Files To Compress";
+            this.btnCompressFiles.UseVisualStyleBackColor = false;
+            this.btnCompressFiles.Click += new System.EventHandler(this.btnCompressFiles_Click);
+            // 
+            // btnExtractSingleFile
+            // 
+            this.btnExtractSingleFile.BackColor = System.Drawing.Color.Turquoise;
+            this.btnExtractSingleFile.Location = new System.Drawing.Point(74, 228);
+            this.btnExtractSingleFile.Name = "btnExtractSingleFile";
+            this.btnExtractSingleFile.Size = new System.Drawing.Size(198, 70);
+            this.btnExtractSingleFile.TabIndex = 10;
+            this.btnExtractSingleFile.Text = "Extract One File  ";
+            this.btnExtractSingleFile.UseVisualStyleBackColor = false;
+            this.btnExtractSingleFile.Click += new System.EventHandler(this.btnExtractSingleFile_Click);
+            // 
+            // progressBarFiles
+            // 
+            this.progressBarFiles.Location = new System.Drawing.Point(360, 76);
+            this.progressBarFiles.Name = "progressBarFiles";
+            this.progressBarFiles.Size = new System.Drawing.Size(471, 23);
+            this.progressBarFiles.Style = System.Windows.Forms.ProgressBarStyle.Continuous;
+            this.progressBarFiles.TabIndex = 11;
+            // 
+            // openFileDialog1
+            // 
+            this.openFileDialog1.FileName = "openFileDialog1";
+            // 
+            // btnExit
+            // 
+            this.btnExit.BackColor = System.Drawing.Color.MediumSpringGreen;
+            this.btnExit.Location = new System.Drawing.Point(409, 406);
+            this.btnExit.Name = "btnExit";
+            this.btnExit.Size = new System.Drawing.Size(198, 70);
+            this.btnExit.TabIndex = 12;
+            this.btnExit.Text = "Exit";
+            this.btnExit.UseVisualStyleBackColor = false;
+            this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
+            // 
+            // Form4
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.White;
+            this.ClientSize = new System.Drawing.Size(868, 487);
+            this.Controls.Add(this.btnExit);
+            this.Controls.Add(this.progressBarFiles);
+            this.Controls.Add(this.btnExtractSingleFile);
+            this.Controls.Add(this.btnBack);
+            this.Controls.Add(this.btnPause);
+            this.Controls.Add(this.btnCancel);
+            this.Controls.Add(this.btnDeCompressFiles);
+            this.Controls.Add(this.btnCompressFiles);
+            this.Font = new System.Drawing.Font("Tahoma", 8F, System.Drawing.FontStyle.Bold);
+            this.Name = "Form4";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Huffman Data Compression and DeCompression";
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Button btnBack;
+        private System.Windows.Forms.Button btnPause;
+        private System.Windows.Forms.Button btnCancel;
+        private System.Windows.Forms.Button btnDeCompressFiles;
+        private System.Windows.Forms.Button btnCompressFiles;
+        private System.Windows.Forms.Button btnExtractSingleFile;
+        private System.Windows.Forms.ProgressBar progressBarFiles;
+        private System.Windows.Forms.OpenFileDialog openFileDialog1;
+        private System.Windows.Forms.Button btnExit;
+    }
+}

@@ -1,0 +1,39 @@
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\bin\Debug\FilesCompressionProject.exe.config
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\bin\Debug\FilesCompressionProject.exe
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\bin\Debug\FilesCompressionProject.pdb
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.csproj.AssemblyReference.cache
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Properties.Resources.resources
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.csproj.GenerateResource.cache
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.csproj.CoreCompileInputs.cache
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.exe
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.pdb
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.exe.config
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form1.resources
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form2.resources
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form3.resources
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form4.resources
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form5.resources
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form6.resources
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\bin\Debug\FilesCompressionProject.exe.config
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\bin\Debug\FilesCompressionProject.exe
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\bin\Debug\FilesCompressionProject.pdb
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form1.resources
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form2.resources
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form3.resources
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form4.resources
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form5.resources
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form6.resources
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Properties.Resources.resources
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.exe
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.pdb
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form10.resources
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form7.resources
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form8.resources
+C:\Users\HP\Downloads\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form9.resources
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form10.resources
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form7.resources
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form8.resources
+C:\Users\User 2004\source\repos\FilesCompressionProject\FilesCompressionProject\obj\Debug\FilesCompressionProject.Form9.resources
